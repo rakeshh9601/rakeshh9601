@@ -1,6 +1,6 @@
 # Hi there, I'm Rakesh Halder! 👋
 
-### 🚀 Apprentice Trainee @ NTPC Limited Farakka | MCA | Web Developer
+### 🚀 Trainee @ NTPC Limited Farakka | MCA | Web Developer
 
 I am a passionate Developer focused on **Workplace Automation** and **Full Stack Development**. Currently, I am leveraging technology at **NTPC Ltd Farakka.** to transform manual workflows into intelligent, automated systems.
 
