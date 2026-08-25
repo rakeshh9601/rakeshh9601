@@ -1,4 +1,4 @@
-# Hi there, I'm Rakesh Halder! 👋
+# Hi there, I'm Rakesh Haldesr! 👋
 
 ### 🚀 Trainee @ NTPC Limited Farakka | MCA | Web Developer
 
